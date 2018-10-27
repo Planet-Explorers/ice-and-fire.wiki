@@ -13,5 +13,5 @@
 
 *******
 **about black hole**
-![](http://i1.bvimg.com/666722/072a3af7488307d3t.jpg)
+![](http://i1.bvimg.com/666722/072a3af7488307d3s.png)
 **black hole don't kill anybody，but it will take someone to someplace.**
