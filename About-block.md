@@ -8,4 +8,4 @@ about lava
 
 member of red team can Stand in lava
 ![](http://i2.bvimg.com/666722/a86d005acf759f7d.png)
-**If member of blue team Stand in water,I also say to you "game over!"**
+**If member of blue team Stand in lava,I also say to you "game over!"**
